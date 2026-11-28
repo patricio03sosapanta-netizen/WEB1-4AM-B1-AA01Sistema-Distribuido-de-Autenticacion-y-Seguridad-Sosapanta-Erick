@@ -1,0 +1,496 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Auth.Api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{208D21C4-4237-4136-BE98-717FA8786E74}|Auth.Api\\Auth.Api.csproj|c:\\users\\usuario\\downloads\\trabajos_de_tercero\\auth.api\\auth.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{208D21C4-4237-4136-BE98-717FA8786E74}|Auth.Api\\Auth.Api.csproj|solutionrelative:auth.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{208D21C4-4237-4136-BE98-717FA8786E74}|Auth.Api\\Auth.Api.csproj|c:\\users\\usuario\\downloads\\trabajos_de_tercero\\auth.api\\auth.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{208D21C4-4237-4136-BE98-717FA8786E74}|Auth.Api\\Auth.Api.csproj|solutionrelative:auth.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{208D21C4-4237-4136-BE98-717FA8786E74}|Auth.Api\\Auth.Api.csproj|c:\\users\\usuario\\downloads\\trabajos_de_tercero\\auth.api\\auth.api\\services\\notificationsapiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{208D21C4-4237-4136-BE98-717FA8786E74}|Auth.Api\\Auth.Api.csproj|solutionrelative:auth.api\\services\\notificationsapiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{208D21C4-4237-4136-BE98-717FA8786E74}|Auth.Api\\Auth.Api.csproj|c:\\users\\usuario\\downloads\\trabajos_de_tercero\\auth.api\\auth.api\\services\\usersapiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{208D21C4-4237-4136-BE98-717FA8786E74}|Auth.Api\\Auth.Api.csproj|solutionrelative:auth.api\\services\\usersapiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{208D21C4-4237-4136-BE98-717FA8786E74}|Auth.Api\\Auth.Api.csproj|c:\\users\\usuario\\downloads\\trabajos_de_tercero\\auth.api\\auth.api\\services\\inotificationsapiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{208D21C4-4237-4136-BE98-717FA8786E74}|Auth.Api\\Auth.Api.csproj|solutionrelative:auth.api\\services\\inotificationsapiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{208D21C4-4237-4136-BE98-717FA8786E74}|Auth.Api\\Auth.Api.csproj|c:\\users\\usuario\\downloads\\trabajos_de_tercero\\auth.api\\auth.api\\services\\iusersapiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{208D21C4-4237-4136-BE98-717FA8786E74}|Auth.Api\\Auth.Api.csproj|solutionrelative:auth.api\\services\\iusersapiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{208D21C4-4237-4136-BE98-717FA8786E74}|Auth.Api\\Auth.Api.csproj|c:\\users\\usuario\\downloads\\trabajos_de_tercero\\auth.api\\auth.api\\services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{208D21C4-4237-4136-BE98-717FA8786E74}|Auth.Api\\Auth.Api.csproj|solutionrelative:auth.api\\services\\jwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{208D21C4-4237-4136-BE98-717FA8786E74}|Auth.Api\\Auth.Api.csproj|c:\\users\\usuario\\downloads\\trabajos_de_tercero\\auth.api\\auth.api\\services\\ijwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{208D21C4-4237-4136-BE98-717FA8786E74}|Auth.Api\\Auth.Api.csproj|solutionrelative:auth.api\\services\\ijwtservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{208D21C4-4237-4136-BE98-717FA8786E74}|Auth.Api\\Auth.Api.csproj|c:\\users\\usuario\\downloads\\trabajos_de_tercero\\auth.api\\auth.api\\models\\passwordresettoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{208D21C4-4237-4136-BE98-717FA8786E74}|Auth.Api\\Auth.Api.csproj|solutionrelative:auth.api\\models\\passwordresettoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{208D21C4-4237-4136-BE98-717FA8786E74}|Auth.Api\\Auth.Api.csproj|c:\\users\\usuario\\downloads\\trabajos_de_tercero\\auth.api\\auth.api\\models\\externallogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{208D21C4-4237-4136-BE98-717FA8786E74}|Auth.Api\\Auth.Api.csproj|solutionrelative:auth.api\\models\\externallogin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{208D21C4-4237-4136-BE98-717FA8786E74}|Auth.Api\\Auth.Api.csproj|c:\\users\\usuario\\downloads\\trabajos_de_tercero\\auth.api\\auth.api\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{208D21C4-4237-4136-BE98-717FA8786E74}|Auth.Api\\Auth.Api.csproj|solutionrelative:auth.api\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{208D21C4-4237-4136-BE98-717FA8786E74}|Auth.Api\\Auth.Api.csproj|c:\\users\\usuario\\downloads\\trabajos_de_tercero\\auth.api\\auth.api\\middleware\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{208D21C4-4237-4136-BE98-717FA8786E74}|Auth.Api\\Auth.Api.csproj|solutionrelative:auth.api\\middleware\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{208D21C4-4237-4136-BE98-717FA8786E74}|Auth.Api\\Auth.Api.csproj|c:\\users\\usuario\\downloads\\trabajos_de_tercero\\auth.api\\auth.api\\dtos\\passwordrecovery\\resetpassworddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{208D21C4-4237-4136-BE98-717FA8786E74}|Auth.Api\\Auth.Api.csproj|solutionrelative:auth.api\\dtos\\passwordrecovery\\resetpassworddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{208D21C4-4237-4136-BE98-717FA8786E74}|Auth.Api\\Auth.Api.csproj|c:\\users\\usuario\\downloads\\trabajos_de_tercero\\auth.api\\auth.api\\dtos\\passwordrecovery\\forgotpassworddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{208D21C4-4237-4136-BE98-717FA8786E74}|Auth.Api\\Auth.Api.csproj|solutionrelative:auth.api\\dtos\\passwordrecovery\\forgotpassworddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{208D21C4-4237-4136-BE98-717FA8786E74}|Auth.Api\\Auth.Api.csproj|c:\\users\\usuario\\downloads\\trabajos_de_tercero\\auth.api\\auth.api\\dtos\\google\\googlelogindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{208D21C4-4237-4136-BE98-717FA8786E74}|Auth.Api\\Auth.Api.csproj|solutionrelative:auth.api\\dtos\\google\\googlelogindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{208D21C4-4237-4136-BE98-717FA8786E74}|Auth.Api\\Auth.Api.csproj|c:\\users\\usuario\\downloads\\trabajos_de_tercero\\auth.api\\auth.api\\dtos\\auth\\tokenresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{208D21C4-4237-4136-BE98-717FA8786E74}|Auth.Api\\Auth.Api.csproj|solutionrelative:auth.api\\dtos\\auth\\tokenresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{208D21C4-4237-4136-BE98-717FA8786E74}|Auth.Api\\Auth.Api.csproj|c:\\users\\usuario\\downloads\\trabajos_de_tercero\\auth.api\\auth.api\\dtos\\auth\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{208D21C4-4237-4136-BE98-717FA8786E74}|Auth.Api\\Auth.Api.csproj|solutionrelative:auth.api\\dtos\\auth\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{208D21C4-4237-4136-BE98-717FA8786E74}|Auth.Api\\Auth.Api.csproj|c:\\users\\usuario\\downloads\\trabajos_de_tercero\\auth.api\\auth.api\\dtos\\auth\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{208D21C4-4237-4136-BE98-717FA8786E74}|Auth.Api\\Auth.Api.csproj|solutionrelative:auth.api\\dtos\\auth\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{208D21C4-4237-4136-BE98-717FA8786E74}|Auth.Api\\Auth.Api.csproj|c:\\users\\usuario\\downloads\\trabajos_de_tercero\\auth.api\\auth.api\\dtos\\auth\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{208D21C4-4237-4136-BE98-717FA8786E74}|Auth.Api\\Auth.Api.csproj|solutionrelative:auth.api\\dtos\\auth\\authresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{208D21C4-4237-4136-BE98-717FA8786E74}|Auth.Api\\Auth.Api.csproj|c:\\users\\usuario\\downloads\\trabajos_de_tercero\\auth.api\\auth.api\\dtos\\admin\\userlistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{208D21C4-4237-4136-BE98-717FA8786E74}|Auth.Api\\Auth.Api.csproj|solutionrelative:auth.api\\dtos\\admin\\userlistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{208D21C4-4237-4136-BE98-717FA8786E74}|Auth.Api\\Auth.Api.csproj|c:\\users\\usuario\\downloads\\trabajos_de_tercero\\auth.api\\auth.api\\dtos\\admin\\updateroledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{208D21C4-4237-4136-BE98-717FA8786E74}|Auth.Api\\Auth.Api.csproj|solutionrelative:auth.api\\dtos\\admin\\updateroledto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{208D21C4-4237-4136-BE98-717FA8786E74}|Auth.Api\\Auth.Api.csproj|c:\\users\\usuario\\downloads\\trabajos_de_tercero\\auth.api\\auth.api\\dtos\\admin\\toggleuserstatusdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{208D21C4-4237-4136-BE98-717FA8786E74}|Auth.Api\\Auth.Api.csproj|solutionrelative:auth.api\\dtos\\admin\\toggleuserstatusdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{208D21C4-4237-4136-BE98-717FA8786E74}|Auth.Api\\Auth.Api.csproj|c:\\users\\usuario\\downloads\\trabajos_de_tercero\\auth.api\\auth.api\\data\\authdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{208D21C4-4237-4136-BE98-717FA8786E74}|Auth.Api\\Auth.Api.csproj|solutionrelative:auth.api\\data\\authdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{208D21C4-4237-4136-BE98-717FA8786E74}|Auth.Api\\Auth.Api.csproj|c:\\users\\usuario\\downloads\\trabajos_de_tercero\\auth.api\\auth.api\\controllers\\passwordrecoverycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{208D21C4-4237-4136-BE98-717FA8786E74}|Auth.Api\\Auth.Api.csproj|solutionrelative:auth.api\\controllers\\passwordrecoverycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{208D21C4-4237-4136-BE98-717FA8786E74}|Auth.Api\\Auth.Api.csproj|c:\\users\\usuario\\downloads\\trabajos_de_tercero\\auth.api\\auth.api\\controllers\\googleauthcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{208D21C4-4237-4136-BE98-717FA8786E74}|Auth.Api\\Auth.Api.csproj|solutionrelative:auth.api\\controllers\\googleauthcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{208D21C4-4237-4136-BE98-717FA8786E74}|Auth.Api\\Auth.Api.csproj|c:\\users\\usuario\\downloads\\trabajos_de_tercero\\auth.api\\auth.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{208D21C4-4237-4136-BE98-717FA8786E74}|Auth.Api\\Auth.Api.csproj|solutionrelative:auth.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{208D21C4-4237-4136-BE98-717FA8786E74}|Auth.Api\\Auth.Api.csproj|c:\\users\\usuario\\downloads\\trabajos_de_tercero\\auth.api\\auth.api\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{208D21C4-4237-4136-BE98-717FA8786E74}|Auth.Api\\Auth.Api.csproj|solutionrelative:auth.api\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{208D21C4-4237-4136-BE98-717FA8786E74}|Auth.Api\\Auth.Api.csproj|c:\\users\\usuario\\downloads\\trabajos_de_tercero\\auth.api\\auth.api\\auth.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{208D21C4-4237-4136-BE98-717FA8786E74}|Auth.Api\\Auth.Api.csproj|solutionrelative:auth.api\\auth.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UsersApiClient.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Auth.Api\\Auth.Api\\Services\\UsersApiClient.cs",
+              "RelativeDocumentMoniker": "Auth.Api\\Services\\UsersApiClient.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Auth.Api\\Auth.Api\\Services\\UsersApiClient.cs",
+              "RelativeToolTip": "Auth.Api\\Services\\UsersApiClient.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAIwC8AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T23:16:52.954Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "NotificationsApiClient.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Auth.Api\\Auth.Api\\Services\\NotificationsApiClient.cs",
+              "RelativeDocumentMoniker": "Auth.Api\\Services\\NotificationsApiClient.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Auth.Api\\Auth.Api\\Services\\NotificationsApiClient.cs",
+              "RelativeToolTip": "Auth.Api\\Services\\NotificationsApiClient.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAwBoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T23:17:34.398Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Auth.Api\\Auth.Api\\Program.cs",
+              "RelativeDocumentMoniker": "Auth.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Auth.Api\\Auth.Api\\Program.cs",
+              "RelativeToolTip": "Auth.Api\\Program.cs",
+              "ViewState": "AgIAAKkAAAAAAAAAAAAkwK8AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T23:32:30.742Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Auth.Api\\Auth.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "Auth.Api\\appsettings.json",
+              "ToolTip": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Auth.Api\\Auth.Api\\appsettings.json",
+              "RelativeToolTip": "Auth.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-27T23:32:52.624Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "INotificationsApiClient.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Auth.Api\\Auth.Api\\Services\\INotificationsApiClient.cs",
+              "RelativeDocumentMoniker": "Auth.Api\\Services\\INotificationsApiClient.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Auth.Api\\Auth.Api\\Services\\INotificationsApiClient.cs",
+              "RelativeToolTip": "Auth.Api\\Services\\INotificationsApiClient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T23:17:15.581Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IUsersApiClient.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Auth.Api\\Auth.Api\\Services\\IUsersApiClient.cs",
+              "RelativeDocumentMoniker": "Auth.Api\\Services\\IUsersApiClient.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Auth.Api\\Auth.Api\\Services\\IUsersApiClient.cs",
+              "RelativeToolTip": "Auth.Api\\Services\\IUsersApiClient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T23:16:36.318Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "JwtService.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Auth.Api\\Auth.Api\\Services\\JwtService.cs",
+              "RelativeDocumentMoniker": "Auth.Api\\Services\\JwtService.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Auth.Api\\Auth.Api\\Services\\JwtService.cs",
+              "RelativeToolTip": "Auth.Api\\Services\\JwtService.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAuwDUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T23:16:18.302Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IJwtService.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Auth.Api\\Auth.Api\\Services\\IJwtService.cs",
+              "RelativeDocumentMoniker": "Auth.Api\\Services\\IJwtService.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Auth.Api\\Auth.Api\\Services\\IJwtService.cs",
+              "RelativeToolTip": "Auth.Api\\Services\\IJwtService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T23:16:04.611Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PasswordResetToken.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Auth.Api\\Auth.Api\\Models\\PasswordResetToken.cs",
+              "RelativeDocumentMoniker": "Auth.Api\\Models\\PasswordResetToken.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Auth.Api\\Auth.Api\\Models\\PasswordResetToken.cs",
+              "RelativeToolTip": "Auth.Api\\Models\\PasswordResetToken.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAowAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T22:56:45.423Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ExternalLogin.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Auth.Api\\Auth.Api\\Models\\ExternalLogin.cs",
+              "RelativeDocumentMoniker": "Auth.Api\\Models\\ExternalLogin.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Auth.Api\\Auth.Api\\Models\\ExternalLogin.cs",
+              "RelativeToolTip": "Auth.Api\\Models\\ExternalLogin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T22:56:28.941Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Auth.Api\\Auth.Api\\Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "Auth.Api\\Models\\ApplicationUser.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Auth.Api\\Auth.Api\\Models\\ApplicationUser.cs",
+              "RelativeToolTip": "Auth.Api\\Models\\ApplicationUser.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAswA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T22:56:12.857Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ExceptionMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Auth.Api\\Auth.Api\\Middleware\\ExceptionMiddleware.cs",
+              "RelativeDocumentMoniker": "Auth.Api\\Middleware\\ExceptionMiddleware.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Auth.Api\\Auth.Api\\Middleware\\ExceptionMiddleware.cs",
+              "RelativeToolTip": "Auth.Api\\Middleware\\ExceptionMiddleware.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAowDYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T23:18:46.1Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ResetPasswordDto.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Auth.Api\\Auth.Api\\DTOs\\PasswordRecovery\\ResetPasswordDto.cs",
+              "RelativeDocumentMoniker": "Auth.Api\\DTOs\\PasswordRecovery\\ResetPasswordDto.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Auth.Api\\Auth.Api\\DTOs\\PasswordRecovery\\ResetPasswordDto.cs",
+              "RelativeToolTip": "Auth.Api\\DTOs\\PasswordRecovery\\ResetPasswordDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAwBEAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T23:12:36.198Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ForgotPasswordDto.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Auth.Api\\Auth.Api\\DTOs\\PasswordRecovery\\ForgotPasswordDto.cs",
+              "RelativeDocumentMoniker": "Auth.Api\\DTOs\\PasswordRecovery\\ForgotPasswordDto.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Auth.Api\\Auth.Api\\DTOs\\PasswordRecovery\\ForgotPasswordDto.cs",
+              "RelativeToolTip": "Auth.Api\\DTOs\\PasswordRecovery\\ForgotPasswordDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T23:12:16.329Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "GoogleLoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Auth.Api\\Auth.Api\\DTOs\\Google\\GoogleLoginDto.cs",
+              "RelativeDocumentMoniker": "Auth.Api\\DTOs\\Google\\GoogleLoginDto.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Auth.Api\\Auth.Api\\DTOs\\Google\\GoogleLoginDto.cs",
+              "RelativeToolTip": "Auth.Api\\DTOs\\Google\\GoogleLoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T23:09:13.008Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "TokenResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Auth.Api\\Auth.Api\\DTOs\\Auth\\TokenResponseDto.cs",
+              "RelativeDocumentMoniker": "Auth.Api\\DTOs\\Auth\\TokenResponseDto.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Auth.Api\\Auth.Api\\DTOs\\Auth\\TokenResponseDto.cs",
+              "RelativeToolTip": "Auth.Api\\DTOs\\Auth\\TokenResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T23:01:10.312Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Auth.Api\\Auth.Api\\DTOs\\Auth\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "Auth.Api\\DTOs\\Auth\\RegisterDto.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Auth.Api\\Auth.Api\\DTOs\\Auth\\RegisterDto.cs",
+              "RelativeToolTip": "Auth.Api\\DTOs\\Auth\\RegisterDto.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAwBAAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T22:58:46.022Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Auth.Api\\Auth.Api\\DTOs\\Auth\\LoginDto.cs",
+              "RelativeDocumentMoniker": "Auth.Api\\DTOs\\Auth\\LoginDto.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Auth.Api\\Auth.Api\\DTOs\\Auth\\LoginDto.cs",
+              "RelativeToolTip": "Auth.Api\\DTOs\\Auth\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T23:00:23.579Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AuthResponseDto.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Auth.Api\\Auth.Api\\DTOs\\Auth\\AuthResponseDto.cs",
+              "RelativeDocumentMoniker": "Auth.Api\\DTOs\\Auth\\AuthResponseDto.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Auth.Api\\Auth.Api\\DTOs\\Auth\\AuthResponseDto.cs",
+              "RelativeToolTip": "Auth.Api\\DTOs\\Auth\\AuthResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T23:02:26.446Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "UserListDto.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Auth.Api\\Auth.Api\\DTOs\\Admin\\UserListDto.cs",
+              "RelativeDocumentMoniker": "Auth.Api\\DTOs\\Admin\\UserListDto.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Auth.Api\\Auth.Api\\DTOs\\Admin\\UserListDto.cs",
+              "RelativeToolTip": "Auth.Api\\DTOs\\Admin\\UserListDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T23:15:06.715Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "UpdateRoleDto.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Auth.Api\\Auth.Api\\DTOs\\Admin\\UpdateRoleDto.cs",
+              "RelativeDocumentMoniker": "Auth.Api\\DTOs\\Admin\\UpdateRoleDto.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Auth.Api\\Auth.Api\\DTOs\\Admin\\UpdateRoleDto.cs",
+              "RelativeToolTip": "Auth.Api\\DTOs\\Admin\\UpdateRoleDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T23:15:20.96Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ToggleUserStatusDto.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Auth.Api\\Auth.Api\\DTOs\\Admin\\ToggleUserStatusDto.cs",
+              "RelativeDocumentMoniker": "Auth.Api\\DTOs\\Admin\\ToggleUserStatusDto.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Auth.Api\\Auth.Api\\DTOs\\Admin\\ToggleUserStatusDto.cs",
+              "RelativeToolTip": "Auth.Api\\DTOs\\Admin\\ToggleUserStatusDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T23:15:34.551Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AuthDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Auth.Api\\Auth.Api\\Data\\AuthDbContext.cs",
+              "RelativeDocumentMoniker": "Auth.Api\\Data\\AuthDbContext.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Auth.Api\\Auth.Api\\Data\\AuthDbContext.cs",
+              "RelativeToolTip": "Auth.Api\\Data\\AuthDbContext.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAcwCYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T22:54:22.497Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "PasswordRecoveryController.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Auth.Api\\Auth.Api\\Controllers\\PasswordRecoveryController.cs",
+              "RelativeDocumentMoniker": "Auth.Api\\Controllers\\PasswordRecoveryController.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Auth.Api\\Auth.Api\\Controllers\\PasswordRecoveryController.cs",
+              "RelativeToolTip": "Auth.Api\\Controllers\\PasswordRecoveryController.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAmwGoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T22:53:35.251Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "GoogleAuthController.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Auth.Api\\Auth.Api\\Controllers\\GoogleAuthController.cs",
+              "RelativeDocumentMoniker": "Auth.Api\\Controllers\\GoogleAuthController.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Auth.Api\\Auth.Api\\Controllers\\GoogleAuthController.cs",
+              "RelativeToolTip": "Auth.Api\\Controllers\\GoogleAuthController.cs",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAAAAwAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T22:52:51.584Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Auth.Api\\Auth.Api\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Auth.Api\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Auth.Api\\Auth.Api\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Auth.Api\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAHEAAAAAAAAAAAAUwIIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T22:49:01.027Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Auth.Api\\Auth.Api\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "Auth.Api\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Auth.Api\\Auth.Api\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "Auth.Api\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAmwFoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T22:53:55.134Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Auth.Api",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Auth.Api\\Auth.Api\\Auth.Api.csproj",
+              "RelativeDocumentMoniker": "Auth.Api\\Auth.Api.csproj",
+              "ToolTip": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Auth.Api\\Auth.Api\\Auth.Api.csproj",
+              "RelativeToolTip": "Auth.Api\\Auth.Api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-11-27T23:18:10.904Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "ContainingType": "Notificaciones.Api.Controllers.EmailsController",
+    "Method": "GetRecent",
+    "RelativePath": "api/Emails/recent",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "count",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Notificaciones.Api.Controllers.EmailsController",
+    "Method": "SendEmail",
+    "RelativePath": "api/Emails/send",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "dto",
+        "Type": "Notificaciones.Api.DTOs.SendEmailDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Notificaciones.Api.Controllers.EmailsController",
+    "Method": "GetStatus",
+    "RelativePath": "api/Emails/status/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

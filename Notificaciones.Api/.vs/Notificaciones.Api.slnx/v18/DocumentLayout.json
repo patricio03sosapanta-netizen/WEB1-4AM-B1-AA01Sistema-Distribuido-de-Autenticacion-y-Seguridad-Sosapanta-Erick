@@ -1,0 +1,198 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Notificaciones.Api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1B10827F-E1B7-BBF2-4F02-1E2D6B04AC20}|Notificaciones.Api\\Notificaciones.Api.csproj|c:\\users\\usuario\\downloads\\trabajos_de_tercero\\notificaciones.api\\notificaciones.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B10827F-E1B7-BBF2-4F02-1E2D6B04AC20}|Notificaciones.Api\\Notificaciones.Api.csproj|solutionrelative:notificaciones.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B10827F-E1B7-BBF2-4F02-1E2D6B04AC20}|Notificaciones.Api\\Notificaciones.Api.csproj|c:\\users\\usuario\\downloads\\trabajos_de_tercero\\notificaciones.api\\notificaciones.api\\services\\smtpservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B10827F-E1B7-BBF2-4F02-1E2D6B04AC20}|Notificaciones.Api\\Notificaciones.Api.csproj|solutionrelative:notificaciones.api\\services\\smtpservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B10827F-E1B7-BBF2-4F02-1E2D6B04AC20}|Notificaciones.Api\\Notificaciones.Api.csproj|c:\\users\\usuario\\downloads\\trabajos_de_tercero\\notificaciones.api\\notificaciones.api\\services\\ismtpservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B10827F-E1B7-BBF2-4F02-1E2D6B04AC20}|Notificaciones.Api\\Notificaciones.Api.csproj|solutionrelative:notificaciones.api\\services\\ismtpservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B10827F-E1B7-BBF2-4F02-1E2D6B04AC20}|Notificaciones.Api\\Notificaciones.Api.csproj|c:\\users\\usuario\\downloads\\trabajos_de_tercero\\notificaciones.api\\notificaciones.api\\controllers\\emailscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B10827F-E1B7-BBF2-4F02-1E2D6B04AC20}|Notificaciones.Api\\Notificaciones.Api.csproj|solutionrelative:notificaciones.api\\controllers\\emailscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B10827F-E1B7-BBF2-4F02-1E2D6B04AC20}|Notificaciones.Api\\Notificaciones.Api.csproj|c:\\users\\usuario\\downloads\\trabajos_de_tercero\\notificaciones.api\\notificaciones.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1B10827F-E1B7-BBF2-4F02-1E2D6B04AC20}|Notificaciones.Api\\Notificaciones.Api.csproj|solutionrelative:notificaciones.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B10827F-E1B7-BBF2-4F02-1E2D6B04AC20}|Notificaciones.Api\\Notificaciones.Api.csproj|c:\\users\\usuario\\downloads\\trabajos_de_tercero\\notificaciones.api\\notificaciones.api\\middleware\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B10827F-E1B7-BBF2-4F02-1E2D6B04AC20}|Notificaciones.Api\\Notificaciones.Api.csproj|solutionrelative:notificaciones.api\\middleware\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B10827F-E1B7-BBF2-4F02-1E2D6B04AC20}|Notificaciones.Api\\Notificaciones.Api.csproj|c:\\users\\usuario\\downloads\\trabajos_de_tercero\\notificaciones.api\\notificaciones.api\\dtos\\emailstatusdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B10827F-E1B7-BBF2-4F02-1E2D6B04AC20}|Notificaciones.Api\\Notificaciones.Api.csproj|solutionrelative:notificaciones.api\\dtos\\emailstatusdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B10827F-E1B7-BBF2-4F02-1E2D6B04AC20}|Notificaciones.Api\\Notificaciones.Api.csproj|c:\\users\\usuario\\downloads\\trabajos_de_tercero\\notificaciones.api\\notificaciones.api\\dtos\\sendemaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B10827F-E1B7-BBF2-4F02-1E2D6B04AC20}|Notificaciones.Api\\Notificaciones.Api.csproj|solutionrelative:notificaciones.api\\dtos\\sendemaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B10827F-E1B7-BBF2-4F02-1E2D6B04AC20}|Notificaciones.Api\\Notificaciones.Api.csproj|c:\\users\\usuario\\downloads\\trabajos_de_tercero\\notificaciones.api\\notificaciones.api\\data\\notificacionesdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B10827F-E1B7-BBF2-4F02-1E2D6B04AC20}|Notificaciones.Api\\Notificaciones.Api.csproj|solutionrelative:notificaciones.api\\data\\notificacionesdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B10827F-E1B7-BBF2-4F02-1E2D6B04AC20}|Notificaciones.Api\\Notificaciones.Api.csproj|c:\\users\\usuario\\downloads\\trabajos_de_tercero\\notificaciones.api\\notificaciones.api\\models\\emailtemplate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B10827F-E1B7-BBF2-4F02-1E2D6B04AC20}|Notificaciones.Api\\Notificaciones.Api.csproj|solutionrelative:notificaciones.api\\models\\emailtemplate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1B10827F-E1B7-BBF2-4F02-1E2D6B04AC20}|Notificaciones.Api\\Notificaciones.Api.csproj|c:\\users\\usuario\\downloads\\trabajos_de_tercero\\notificaciones.api\\notificaciones.api\\models\\emailsend.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1B10827F-E1B7-BBF2-4F02-1E2D6B04AC20}|Notificaciones.Api\\Notificaciones.Api.csproj|solutionrelative:notificaciones.api\\models\\emailsend.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Notificaciones.Api\\Notificaciones.Api\\Program.cs",
+              "RelativeDocumentMoniker": "Notificaciones.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Notificaciones.Api\\Notificaciones.Api\\Program.cs",
+              "RelativeToolTip": "Notificaciones.Api\\Program.cs",
+              "ViewState": "AgIAAHQAAAAAAAAAAAAIwIcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T01:15:11.119Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ISmtpService.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Notificaciones.Api\\Notificaciones.Api\\Services\\ISmtpService.cs",
+              "RelativeDocumentMoniker": "Notificaciones.Api\\Services\\ISmtpService.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Notificaciones.Api\\Notificaciones.Api\\Services\\ISmtpService.cs",
+              "RelativeToolTip": "Notificaciones.Api\\Services\\ISmtpService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T01:08:26.943Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SmtpService.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Notificaciones.Api\\Notificaciones.Api\\Services\\SmtpService.cs",
+              "RelativeDocumentMoniker": "Notificaciones.Api\\Services\\SmtpService.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Notificaciones.Api\\Notificaciones.Api\\Services\\SmtpService.cs",
+              "RelativeToolTip": "Notificaciones.Api\\Services\\SmtpService.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAwD8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T01:08:41.776Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmailsController.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Notificaciones.Api\\Notificaciones.Api\\Controllers\\EmailsController.cs",
+              "RelativeDocumentMoniker": "Notificaciones.Api\\Controllers\\EmailsController.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Notificaciones.Api\\Notificaciones.Api\\Controllers\\EmailsController.cs",
+              "RelativeToolTip": "Notificaciones.Api\\Controllers\\EmailsController.cs",
+              "ViewState": "AgIAAHEAAAAAAAAAAAAAwHsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T01:06:44.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Notificaciones.Api\\Notificaciones.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "Notificaciones.Api\\appsettings.json",
+              "ToolTip": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Notificaciones.Api\\Notificaciones.Api\\appsettings.json",
+              "RelativeToolTip": "Notificaciones.Api\\appsettings.json",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABMAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-11-28T01:15:25.407Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ExceptionMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Notificaciones.Api\\Notificaciones.Api\\Middleware\\ExceptionMiddleware.cs",
+              "RelativeDocumentMoniker": "Notificaciones.Api\\Middleware\\ExceptionMiddleware.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Notificaciones.Api\\Notificaciones.Api\\Middleware\\ExceptionMiddleware.cs",
+              "RelativeToolTip": "Notificaciones.Api\\Middleware\\ExceptionMiddleware.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAA6wCAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T01:09:01.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EmailStatusDto.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Notificaciones.Api\\Notificaciones.Api\\DTOs\\EmailStatusDto.cs",
+              "RelativeDocumentMoniker": "Notificaciones.Api\\DTOs\\EmailStatusDto.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Notificaciones.Api\\Notificaciones.Api\\DTOs\\EmailStatusDto.cs",
+              "RelativeToolTip": "Notificaciones.Api\\DTOs\\EmailStatusDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T01:08:06.403Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SendEmailDto.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Notificaciones.Api\\Notificaciones.Api\\DTOs\\SendEmailDto.cs",
+              "RelativeDocumentMoniker": "Notificaciones.Api\\DTOs\\SendEmailDto.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Notificaciones.Api\\Notificaciones.Api\\DTOs\\SendEmailDto.cs",
+              "RelativeToolTip": "Notificaciones.Api\\DTOs\\SendEmailDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T01:07:48.528Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "NotificacionesDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Notificaciones.Api\\Notificaciones.Api\\Data\\NotificacionesDbContext.cs",
+              "RelativeDocumentMoniker": "Notificaciones.Api\\Data\\NotificacionesDbContext.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Notificaciones.Api\\Notificaciones.Api\\Data\\NotificacionesDbContext.cs",
+              "RelativeToolTip": "Notificaciones.Api\\Data\\NotificacionesDbContext.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAmwB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T01:06:58.107Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "EmailTemplate.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Notificaciones.Api\\Notificaciones.Api\\Models\\EmailTemplate.cs",
+              "RelativeDocumentMoniker": "Notificaciones.Api\\Models\\EmailTemplate.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Notificaciones.Api\\Notificaciones.Api\\Models\\EmailTemplate.cs",
+              "RelativeToolTip": "Notificaciones.Api\\Models\\EmailTemplate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T01:07:31.584Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "EmailSend.cs",
+              "DocumentMoniker": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Notificaciones.Api\\Notificaciones.Api\\Models\\EmailSend.cs",
+              "RelativeDocumentMoniker": "Notificaciones.Api\\Models\\EmailSend.cs",
+              "ToolTip": "C:\\Users\\Usuario\\Downloads\\trabajos_de_tercero\\Notificaciones.Api\\Notificaciones.Api\\Models\\EmailSend.cs",
+              "RelativeToolTip": "Notificaciones.Api\\Models\\EmailSend.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T01:07:18.027Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

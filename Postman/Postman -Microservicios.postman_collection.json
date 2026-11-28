@@ -1,0 +1,800 @@
+{
+  "info": {
+    "_postman_id": "9d1b7bbc-bd93-4284-828e-2e552bfd1faa",
+    "name": "Postman -Microservicios",
+    "description": "Colección Postman para probar los tres servicios de AA01: Auth.Api, Usuarios.Api y Notificaciones.Api. No contiene secretos. Las URLs se controlan mediante variables de entorno.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "57564361",
+    "_collection_link": "https://go.postman.co/collection/57564361-9d1b7bbc-bd93-4284-828e-2e552bfd1faa?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "01 - Auth.Api",
+      "item": [
+        {
+          "name": "01 - Registrar Cliente",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Respuesta de registro', function () { pm.expect([200,201,400,409]).to.include(pm.response.code); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"nombres\": \"Cliente Prueba\", \"correo\": \"{{correoPrueba}}\", \"password\": \"{{passwordPrueba}}\", \"confirmarPassword\": \"{{passwordPrueba}}\"}",
+              "options": {
+                "raw": {
+                  "language": "text"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:5005/api/Auth/register",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5005",
+              "path": [
+                "api",
+                "Auth",
+                "register"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "02 - Login Cliente",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Login procesado', function () { pm.expect([200,400,401,403]).to.include(pm.response.code); });\nif (pm.response.code === 200) {\n  let body = pm.response.json();\n  if (body.token) pm.collectionVariables.set('token', body.token);\n  if (body.usuarioId) pm.collectionVariables.set('usuarioId', String(body.usuarioId));\n}"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"correo\": \"{{correoPrueba}}\", \"password\": \"{{passwordPrueba}}\"}",
+              "options": {
+                "raw": {
+                  "language": "text"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:5005/api/Auth/login",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5005",
+              "path": [
+                "api",
+                "Auth",
+                "login"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "03 - Mi usuario / JWT",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:5005/api/Auth/me",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5005",
+              "path": [
+                "api",
+                "Auth",
+                "me"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "04 - Login con credenciales incorrectas",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Login incorrecto rechazado', function () { pm.expect([400,401,403]).to.include(pm.response.code); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"correo\": \"{{correoPrueba}}\", \"password\": \"PasswordIncorrecta123!\"}",
+              "options": {
+                "raw": {
+                  "language": "text"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:5005/api/Auth/login",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5005",
+              "path": [
+                "api",
+                "Auth",
+                "login"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "05 - Solicitar recuperación de contraseña",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"correo\": \"{{correoPrueba}}\"}",
+              "options": {
+                "raw": {
+                  "language": "text"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:5005/api/Auth/forgot-password",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5005",
+              "path": [
+                "api",
+                "Auth",
+                "forgot-password"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "06 - Restablecer contraseña",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"correo\": \"{{correoPrueba}}\", \"token\": \"{{resetToken}}\", \"nuevaPassword\": \"NuevaPassword123!\", \"confirmarPassword\": \"NuevaPassword123!\"}",
+              "options": {
+                "raw": {
+                  "language": "text"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:5005/api/Auth/reset-password",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5005",
+              "path": [
+                "api",
+                "Auth",
+                "reset-password"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "07 - Google Login (abrir en navegador)",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:5005/api/Auth/google",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5005",
+              "path": [
+                "api",
+                "Auth",
+                "google"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "08 - Perfil administrativo / listar usuarios",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:5005/api/Admin/users",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5005",
+              "path": [
+                "api",
+                "Admin",
+                "users"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "10 - Administrador - cambiar rol",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"rol\": \"Cliente\"}",
+              "options": {
+                "raw": {
+                  "language": "text"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:5005/api/Admin/users/1/rol",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5005",
+              "path": [
+                "api",
+                "Admin",
+                "users",
+                "1",
+                "rol"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "11 - Cambio de contraseña",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"passwordActual\": \"Cliente123!\", \"nuevaPassword\": \"NuevaPassword123!\", \"confirmarPassword\": \"NuevaPassword123!\"}",
+              "options": {
+                "raw": {
+                  "language": "text"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:5105/api/Auth/change-password",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5105",
+              "path": [
+                "api",
+                "Auth",
+                "change-password"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "02 - Usuarios.Api",
+      "item": [
+        {
+          "name": "01 - Consultar mi perfil",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:5005/api/Usuarios/perfil",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5005",
+              "path": [
+                "api",
+                "Usuarios",
+                "perfil"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "02 - Actualizar mi perfil",
+          "request": {
+            "method": "PUT",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"nombres\": \"Cliente Prueba Actualizado\", \"correo\": \"{{correoPrueba}}\", \"telefono\": \"0999999999\", \"direccion\": \"Quito - Ecuador\"}",
+              "options": {
+                "raw": {
+                  "language": "text"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:5105/api/Usuarios/perfil",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5105",
+              "path": [
+                "api",
+                "Usuarios",
+                "perfil"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "03 - Consultar perfil por UsuarioId",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:5105/api/Usuarios/1",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5105",
+              "path": [
+                "api",
+                "Usuarios",
+                "1"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "04 - Intentar consultar perfil sin JWT",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Sin token debe rechazar acceso', function () { pm.expect([401,403]).to.include(pm.response.code); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "http://localhost:5105/api/Usuarios/perfil",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5105",
+              "path": [
+                "api",
+                "Usuarios",
+                "perfil"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "03 - Notificaciones.Api",
+      "item": [
+        {
+          "name": "01 - Enviar correo de bienvenida",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"destinatario\": \"{{correoPrueba}}\", \"asunto\": \"Bienvenido al sistema\", \"mensaje\": \"Su cuenta ha sido registrada correctamente.\"}",
+              "options": {
+                "raw": {
+                  "language": "text"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:5284/api/Notificaciones/bienvenida",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5284",
+              "path": [
+                "api",
+                "Notificaciones",
+                "bienvenida"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "02 - Enviar correo de recuperación",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              },
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"destinatario\": \"{{correoPrueba}}\", \"asunto\": \"Recuperaci\\u00f3n de contrase\\u00f1a\", \"enlace\": \"{{authUrl}}/reset-password?email={{correoPrueba}}&token={{resetToken}}\"}",
+              "options": {
+                "raw": {
+                  "language": "text"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:5284/api/Notificaciones/recuperacion",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5284",
+              "path": [
+                "api",
+                "Notificaciones",
+                "recuperacion"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "03 - Consultar estado de envío",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "url": {
+              "raw": "http://localhost:5284/api/Notificaciones",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5284",
+              "path": [
+                "api",
+                "Notificaciones"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "04 - Intentar envío sin autorización",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "type": "text/javascript",
+                "exec": [
+                  "pm.test('Solicitud no autorizada bloqueada', function () { pm.expect([401,403]).to.include(pm.response.code); });"
+                ]
+              }
+            }
+          ],
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\"destinatario\": \"{{correoPrueba}}\", \"asunto\": \"Prueba no autorizada\", \"mensaje\": \"No deber\\u00eda enviarse.\"}",
+              "options": {
+                "raw": {
+                  "language": "text"
+                }
+              }
+            },
+            "url": {
+              "raw": "http://localhost:5284/api/Notificaciones/bienvenida",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "5284",
+              "path": [
+                "api",
+                "Notificaciones",
+                "bienvenida"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "04 - Pruebas de seguridad solicitadas",
+      "item": [
+        {
+          "name": "01 - Usuarios.Api con JWT inválido",
+          "event": [
+            {
+              "listen": "test",
+              "script": {
+                "exec": [
+                  "pm.test('JWT inválido rechazado', function () { pm.expect([401,403]).to.include(pm.response.code); });"
+                ],
+                "type": "text"
+              }
+            }
+          ],
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "{{bearer_token_0ag7}}"
+              }
+            ],
+            "url": {
+              "raw": "{{usuariosUrl}}/api/Usuarios/perfil",
+              "host": [
+                "{{usuariosUrl}}"
+              ],
+              "path": [
+                "api",
+                "Usuarios",
+                "perfil"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "02 - Admin con token de Cliente",
+          "request": {
+            "method": "GET",
+            "header": [
+              {
+                "key": "Authorization",
+                "value": "Bearer {{token}}"
+              }
+            ],
+            "url": {
+              "raw": "{{authUrl}}/api/Admin/users",
+              "host": [
+                "{{authUrl}}"
+              ],
+              "path": [
+                "api",
+                "Admin",
+                "users"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "03 - Timeout de servicio",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{usuariosUrl}}/api/Usuarios/perfil",
+              "host": [
+                "{{usuariosUrl}}"
+              ],
+              "path": [
+                "api",
+                "Usuarios",
+                "perfil"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ],
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "exec": [
+          "pm.request.headers.upsert({key: 'Accept', value: 'application/json'});"
+        ],
+        "type": "text/javascript"
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "authUrl",
+      "value": "https://localhost:7001"
+    },
+    {
+      "key": "usuariosUrl",
+      "value": "https://localhost:7002"
+    },
+    {
+      "key": "notificacionesUrl",
+      "value": "https://localhost:7003"
+    },
+    {
+      "key": "token",
+      "value": ""
+    },
+    {
+      "key": "usuarioId",
+      "value": "1"
+    },
+    {
+      "key": "correoPrueba",
+      "value": "cliente.prueba@example.com"
+    },
+    {
+      "key": "passwordPrueba",
+      "value": "Cliente123!"
+    },
+    {
+      "key": "adminCorreo",
+      "value": "admin@seguridad.local"
+    },
+    {
+      "key": "adminPassword",
+      "value": ""
+    },
+    {
+      "key": "resetToken",
+      "value": ""
+    },
+    {
+      "key": "bearer_token_0ag7",
+      "secret": true
+    }
+  ]
+}
